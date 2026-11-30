@@ -83,6 +83,41 @@ Importantly, the issues can and should be updated over time, we wil be flexible 
 
 #### Project-management for tracking projects and deliverables
 
+Das [project-management-Repository](https://github.com/iat-dml/project-management) nutzt die DML ausschließlich für die interne Projektplanung. Es enthält keinen Code, sondern die Issues und GitHub Projects, mit denen wir unsere eigene Arbeit planen, verfolgen und später nachvollziehen. Das Repository ist **privat und bleibt privat**.
+
+Die Grundsätze sind einfach: Alles wird als Issue erfasst, damit es durchsuchbar und nachvollziehbar ist. Jedes Issue wird einem oder mehreren Teammitgliedern zugewiesen, damit die Zuständigkeit klar ist. Jedes Issue landet auf einem Projektboard (siehe [Unsere Projektboards](#sec-project_boards)) und erhält dort ein **Target date**, sobald feststeht, bis wann es erledigt sein soll. Issues werden **geschlossen, nie gelöscht**, damit unsere Historie erhalten bleibt.
+
+Neben den Standard-Labels von GitHub verwenden wir eigene Labels: `admin` (eine Verwaltungsaufgabe), `infrastructure` (unsere eigene DML-Infrastruktur, z. B. Wissensbasis, Vorlagen, CI-Routinen), `outreach` (externe Kommunikation und Veranstaltungen), `project-idea` (eine Idee für ein mögliches DML-Projekt) und `training-offering` (ein zu entwickelndes Schulungsangebot). Drei weitere Labels steuern, wo ein Issue erscheint und wie es terminiert wird: `personal` (eine persönliche Aufgabe; sie erscheint nicht auf dem Teamboard, sondern auf dem TO-DOs-Board der zuständigen Person), `deadline` (das Target date ist ein fester externer Termin, etwa eine Einreichung oder eine Bewerbung) und `someday` (bewusst ohne Termin offen gehalten). `deadline` und `someday` verwenden wir auch in unseren anderen Repositories. Das Label `personal` verbirgt ein Issue nicht: Alle Mitglieder der Organisation können es weiterhin lesen. Vertrauliches gehört deshalb nicht auf GitHub.
+
+##### Unsere Projektboards {#sec-project_boards}
+
+Wir planen mit [GitHub Projects](https://github.com/orgs/iat-dml/projects), die wir Boards nennen. Alle Boards entstehen aus derselben Vorlage und haben daher dieselben **Status**-Optionen (Backlog, Ready, In progress, Waiting on others, Done), die Felder **Target date** und **Start date** sowie dieselben Ansichten. Jedes Board übernimmt neue Issues aus einem Repository automatisch, über eine Auto-add-Regel.
+
+| Board | Inhalt | Übernimmt neue Issues aus |
+|------------------|------------------------------|------------------------------|
+| [DML work](https://github.com/orgs/iat-dml/projects/1) | Teamarbeit aus all unseren Repositories; das Board für unsere Gruppentreffen | `project-management`, außer mit dem Label `personal` |
+| [Ben's TO-DOs](https://github.com/orgs/iat-dml/projects/3) | Bens persönliche Aufgaben | `project-management`, mit dem Label `personal` und Ben zugewiesen |
+| [IAT MIS](https://github.com/orgs/iat-dml/projects/8) | Das IAT Management Information System | `iat-mis` |
+| [service-desk](https://github.com/orgs/iat-dml/projects/5) | Serviceanfragen | `service-desk` |
+| [ZALF RDM System](https://github.com/orgs/iat-dml/projects/10) | Das Forschungsdatenmanagement-System des ZALF | `zalf-rdm-system` |
+| [DML project template](https://github.com/orgs/iat-dml/projects/9) | Nichts; wird kopiert, um neue Boards anzulegen | — |
+
+Ein eigenes Board bekommt nur eine größere Initiative mit eigenen Beteiligten. Issues aus unseren anderen Repositories fügen wir von Hand zu DML work hinzu, sobald sie einen Termin brauchen. Sub-Issues folgen ihrem übergeordneten Issue automatisch auf dessen Board.
+
+Für ein neues Board öffnen wir die Vorlage, wählen **⋯ → Make a copy** und richten anschließend unter **⋯ → Workflows → Auto-add to project** die Auto-add-Regel ein. Eine Kopie übernimmt Ansichten und Workflows, aber nicht die Auto-add-Regel. In unserem GitHub-Tarif kann jedes Board eine Regel haben, die ein Repository beobachtet.
+
+Neue Teammitglieder bekommen ein eigenes Board: eine Kopie der Vorlage mit dem Namen „Name's TO-DOs“ und der Auto-add-Regel `is:issue is:open label:personal assignee:`, gefolgt von ihrem GitHub-Login, auf `project-management`. Die Issue-Vorlage **Personal to-do** in `project-management` setzt das Label `personal`.
+
+##### Gruppentreffen {#sec-group_meetings}
+
+In unseren Gruppentreffen gehen wir das Board DML work Ansicht für Ansicht durch:
+
+1.  **Next 2 weeks**: offene Issues mit einem Target date in den nächsten zwei Wochen (Filter der Ansicht: `is:open target-date:<=@today+14`).
+2.  **Waiting on others**: Issues, die darauf warten, dass jemand anderes handelt; wir klären, wer nachfasst.
+3.  **By person**: woran jede und jeder von uns gerade arbeitet, gruppiert nach zugewiesener Person.
+
+Neue Themen aus dem Treffen bekommen ein Issue und ein Target date. Ein eigenes Board wie IAT MIS oder ZALF RDM System öffnen wir, wenn sein Thema auf der Tagesordnung steht.
+
 #### Training for our educational materials
 
 #### iat-dml.github.io our website

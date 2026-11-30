@@ -154,11 +154,40 @@ Where possible we produce English and German versions of major documents, render
 
 The [project-management repo](https://github.com/iat-dml/project-management) is used exclusively for internal project management by the DML group. It contains no code — it is simply a home for the issues and GitHub Projects that let us plan, track, and look back on our own work. This repo is **private and will remain private**; it is for internal planning only and is not intended for external visibility.
 
-The working principles are simple: everything is captured as an issue so it is searchable and traceable; every issue is assigned to one or more team members so ownership is clear; issues are added to the relevant GitHub Project so they appear on the right board and roadmap; and issues are **closed, never deleted**, so our history stays intact and decisions can be understood retrospectively.
+The working principles are simple: everything is captured as an issue so it is searchable and traceable; every issue is assigned to one or more team members so ownership is clear; every issue lands on a project board (see [Our project boards](#sec-project_boards)), where it gets a **Target date** once we know when it should be done; and issues are **closed, never deleted**, so our history stays intact and decisions can be understood retrospectively.
 
-Alongside the standard GitHub labels, we use custom labels to classify issues: `admin` (an administrative task to be completed), `infrastructure` (our own DML infrastructure, i.e. knowledge base, templates, CI routines), `outreach` (external communication and event attendance), `project-idea` (a lead or idea for a potential DML project), and `training-offering` (a training offering to be developed).
+Alongside the standard GitHub labels, we use custom labels to classify issues: `admin` (an administrative task to be completed), `infrastructure` (our own DML infrastructure, i.e. knowledge base, templates, CI routines), `outreach` (external communication and event attendance), `project-idea` (a lead or idea for a potential DML project), and `training-offering` (a training offering to be developed). Three more labels steer where an issue appears and how it is dated: `personal` (a personal to-do, kept off the team board and placed on its owner's TO-DOs board), `deadline` (the Target date is a fixed external date that cannot move, such as a submission or an application) and `someday` (kept open on purpose without a date). `deadline` and `someday` are used in our other repositories too. The `personal` label does not hide an issue: everyone in the organisation can still read it, so keep confidential details out of GitHub.
 
 When writing issues, be descriptive enough that someone can understand the issue later without extra context, link to files on `main` (with a line range where useful) when referring to specific files or lines, break larger work into [sub-issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/adding-sub-issues), and record progress in comments as work proceeds (e.g. *"email sent to …"*) so the trail is captured on the issue itself. See the [project-management README](https://github.com/iat-dml/project-management/blob/main/README.md) for the full overview.
+
+##### Our project boards {#sec-project_boards}
+
+We plan in [GitHub Projects](https://github.com/orgs/iat-dml/projects), which we call boards. Every board is made from the same template, so all of them have the same **Status** options (Backlog, Ready, In progress, Waiting on others, Done), a **Target date** and a **Start date**, and the same views. Each board takes in new issues from one repository by itself, through an auto-add rule.
+
+| Board | What it holds | Takes in new issues from |
+|------------------|------------------------------|------------------------------|
+| [DML work](https://github.com/orgs/iat-dml/projects/1) | Team work across our repositories; the board for group meetings | `project-management`, unless labelled `personal` |
+| [Ben's TO-DOs](https://github.com/orgs/iat-dml/projects/3) | Ben's personal to-dos | `project-management`, labelled `personal` and assigned to Ben |
+| [IAT MIS](https://github.com/orgs/iat-dml/projects/8) | The IAT Management Information System | `iat-mis` |
+| [service-desk](https://github.com/orgs/iat-dml/projects/5) | Service requests (see [`service-desk`](#sec-service_desk)) | `service-desk` |
+| [ZALF RDM System](https://github.com/orgs/iat-dml/projects/10) | The ZALF research data management system | `zalf-rdm-system` |
+| [DML project template](https://github.com/orgs/iat-dml/projects/9) | Nothing; it is copied to make new boards | — |
+
+Only a larger initiative with its own stakeholders gets a board of its own. Issues from our other repositories are added to DML work by hand when they need a date, and sub-issues follow their parent onto its board automatically.
+
+To make a new board, open the template, choose **⋯ → Make a copy**, and then set its auto-add rule under **⋯ → Workflows → Auto-add to project**. A copy brings the views and workflows but not the auto-add rule, and on our GitHub plan each board can have one rule, watching one repository.
+
+When a new team member joins, they get their own board: a copy of the template named "Name's TO-DOs", with the auto-add rule on `project-management` set to `is:issue is:open label:personal assignee:` followed by their GitHub login. The **Personal to-do** issue template in `project-management` applies the `personal` label.
+
+##### Group meetings {#sec-group_meetings}
+
+In group meetings we go through the DML work board, view by view:
+
+1.  **Next 2 weeks**: open issues with a Target date in the coming fortnight (the view's filter is `is:open target-date:<=@today+14`).
+2.  **Waiting on others**: issues blocked until someone else acts, so we can agree who follows them up.
+3.  **By person**: what each of us has on, grouped by assignee.
+
+Anything new that comes up gets an issue and a Target date during the meeting. We open a dedicated board, such as IAT MIS or ZALF RDM System, when its topic is on the agenda.
 
 #### `training` for our educational materials
 
