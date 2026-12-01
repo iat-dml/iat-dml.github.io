@@ -1,15 +1,20 @@
 [
   {
-    "listing": "/team.html",
+    "listing": "/projects.html",
     "items": [
-      "/team/Ben.html",
-      "/team/DS.html",
-      "/team/RSE.html"
+      "/projects/birdnet-passage.html",
+      "/projects/living-labs-base-maps.html",
+      "/projects/quarto-workshop.html",
+      "/projects/living-lab-dashboards.html",
+      "/projects/policy-lab-guide.html",
+      "/projects/monkshilllabs.html",
+      "/projects/zalf-iat-templates.html"
     ]
   },
   {
     "listing": "/news.html",
     "items": [
+      "/news/2026-11-zalf-quarto-workshop.html",
       "/news/2026-09-iat-statusseminar.html",
       "/news/2026-06-iemss-workshop.html",
       "/news/2026-06-barcamp-openscience.html",
@@ -20,6 +25,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/news/2026-11-zalf-quarto-workshop.html",
       "/news/2026-09-iat-statusseminar.html",
       "/news/2026-06-iemss-workshop.html",
       "/news/2026-06-barcamp-openscience.html",
@@ -35,15 +41,11 @@
     ]
   },
   {
-    "listing": "/projects.html",
+    "listing": "/team.html",
     "items": [
-      "/projects/birdnet-passage.html",
-      "/projects/living-labs-base-maps.html",
-      "/projects/quarto-workshop.html",
-      "/projects/living-lab-dashboards.html",
-      "/projects/policy-lab-guide.html",
-      "/projects/monkshilllabs.html",
-      "/projects/zalf-iat-templates.html"
+      "/team/Ben.html",
+      "/team/DS.html",
+      "/team/RSE.html"
     ]
   }
 ]

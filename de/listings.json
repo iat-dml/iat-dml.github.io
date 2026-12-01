@@ -1,17 +1,7 @@
 [
   {
-    "listing": "/team.html",
+    "listing": "/projects.html",
     "items": [
-      "/team/Ben.html",
-      "/team/DS.html",
-      "/team/RSE.html"
-    ]
-  },
-  {
-    "listing": "/index.html",
-    "items": [
-      "/news/2026-09-iat-statusseminar.html",
-      "/news/2026-03-fairagro-summit.html",
       "/projects/birdnet-passage.html",
       "/projects/living-labs-base-maps.html",
       "/projects/quarto-workshop.html",
@@ -29,8 +19,10 @@
     ]
   },
   {
-    "listing": "/projects.html",
+    "listing": "/index.html",
     "items": [
+      "/news/2026-09-iat-statusseminar.html",
+      "/news/2026-03-fairagro-summit.html",
       "/projects/birdnet-passage.html",
       "/projects/living-labs-base-maps.html",
       "/projects/quarto-workshop.html",
@@ -38,6 +30,14 @@
       "/projects/policy-lab-guide.html",
       "/projects/monkshilllabs.html",
       "/projects/zalf-iat-templates.html"
+    ]
+  },
+  {
+    "listing": "/team.html",
+    "items": [
+      "/team/Ben.html",
+      "/team/DS.html",
+      "/team/RSE.html"
     ]
   }
 ]
