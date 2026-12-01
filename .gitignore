@@ -10,3 +10,6 @@ _DESIGN.md
 .planning/HANDOFF.json
 .planning/HANDOFF.json
 .planning/HANDOFF.json
+
+# The pull-docs-from-knowledge-management workflow checks knowledge-management out here; never commit it
+/source/
