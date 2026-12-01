@@ -55,6 +55,16 @@
           "zen"
         ],
         "note": "Automated publication to GitHub Pages and archiving to Zenodo."
+      },
+      {
+        "id": "planning",
+        "label": "Planning our work",
+        "focus": [
+          "pm",
+          "boards",
+          "sd"
+        ],
+        "note": "Issues land on project boards by themselves, where they get a target date."
       }
     ],
     "visual_preset": "editorial",
@@ -284,6 +294,20 @@
         190,
         56
       ]
+    },
+    {
+      "id": "boards",
+      "type": "cloud",
+      "label": "GitHub Projects",
+      "sublabel": "boards with target dates",
+      "pos": [
+        1105,
+        460
+      ],
+      "size": [
+        190,
+        56
+      ]
     }
   ],
   "connections": [
@@ -492,6 +516,15 @@
       "label": "plans our own work",
       "fromSide": "top",
       "toSide": "bottom"
+    },
+    {
+      "id": "pm-to-boards",
+      "from": "pm",
+      "to": "boards",
+      "label": "auto-add",
+      "variant": "dashed",
+      "fromSide": "right",
+      "toSide": "left"
     }
   ],
   "cards": [

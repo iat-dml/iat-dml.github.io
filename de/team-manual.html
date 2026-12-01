@@ -370,7 +370,68 @@ ul.task-list li input[type="checkbox"] {
 <p>Importantly, the issues can and should be updated over time, we wil be flexible as to whether we always add new information by ediitng the original issue or by adding comments or sub issues. But the key point is that the issue should be a living document that captures the progress and details of the request from reception to completion and we will use a <a href="https://github.com/iat-dml/dml-content-publisher">custom AI agent skill</a> to automate the writing of <a href="https://github.com/iat-dml/DML.github.io/tree/main/projects">blog style pages for each project</a> for the DML website based on the information in the issue.</p>
 </section></section><section id="knowledge-management-for-documentation" class="level4"><h4 class="anchored" data-anchor-id="knowledge-management-for-documentation">Knowledge-management for documentation</h4>
 </section><section id="project-management-for-tracking-projects-and-deliverables" class="level4"><h4 class="anchored" data-anchor-id="project-management-for-tracking-projects-and-deliverables">Project-management for tracking projects and deliverables</h4>
-</section><section id="training-for-our-educational-materials" class="level4"><h4 class="anchored" data-anchor-id="training-for-our-educational-materials">Training for our educational materials</h4>
+<p>Das <a href="https://github.com/iat-dml/project-management">project-management-Repository</a> nutzt die DML ausschließlich für die interne Projektplanung. Es enthält keinen Code, sondern die Issues und GitHub Projects, mit denen wir unsere eigene Arbeit planen, verfolgen und später nachvollziehen. Das Repository ist <strong>privat und bleibt privat</strong>.</p>
+<p>Die Grundsätze sind einfach: Alles wird als Issue erfasst, damit es durchsuchbar und nachvollziehbar ist. Jedes Issue wird einem oder mehreren Teammitgliedern zugewiesen, damit die Zuständigkeit klar ist. Jedes Issue landet auf einem Projektboard (siehe <a href="#sec-project_boards">Unsere Projektboards</a>) und erhält dort ein <strong>Target date</strong>, sobald feststeht, bis wann es erledigt sein soll. Issues werden <strong>geschlossen, nie gelöscht</strong>, damit unsere Historie erhalten bleibt.</p>
+<p>Neben den Standard-Labels von GitHub verwenden wir eigene Labels: <code>admin</code> (eine Verwaltungsaufgabe), <code>infrastructure</code> (unsere eigene DML-Infrastruktur, z. B. Wissensbasis, Vorlagen, CI-Routinen), <code>outreach</code> (externe Kommunikation und Veranstaltungen), <code>project-idea</code> (eine Idee für ein mögliches DML-Projekt) und <code>training-offering</code> (ein zu entwickelndes Schulungsangebot). Drei weitere Labels steuern, wo ein Issue erscheint und wie es terminiert wird: <code>personal</code> (eine persönliche Aufgabe; sie erscheint nicht auf dem Teamboard, sondern auf dem TO-DOs-Board der zuständigen Person), <code>deadline</code> (das Target date ist ein fester externer Termin, etwa eine Einreichung oder eine Bewerbung) und <code>someday</code> (bewusst ohne Termin offen gehalten). <code>deadline</code> und <code>someday</code> verwenden wir auch in unseren anderen Repositories. Das Label <code>personal</code> verbirgt ein Issue nicht: Alle Mitglieder der Organisation können es weiterhin lesen. Vertrauliches gehört deshalb nicht auf GitHub.</p>
+<section id="sec-project_boards" class="level5"><h5 class="anchored" data-anchor-id="sec-project_boards">Unsere Projektboards</h5>
+<p>Wir planen mit <a href="https://github.com/orgs/iat-dml/projects">GitHub Projects</a>, die wir Boards nennen. Alle Boards entstehen aus derselben Vorlage und haben daher dieselben <strong>Status</strong>-Optionen (Backlog, Ready, In progress, Waiting on others, Done), die Felder <strong>Target date</strong> und <strong>Start date</strong> sowie dieselben Ansichten. Jedes Board übernimmt neue Issues aus einem Repository automatisch, über eine Auto-add-Regel.</p>
+<table class="caption-top table">
+<thead><tr class="header">
+<th>Board</th>
+<th>Inhalt</th>
+<th>Übernimmt neue Issues aus</th>
+</tr></thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://github.com/orgs/iat-dml/projects/1">DML work</a></td>
+<td>Teamarbeit aus all unseren Repositories; das Board für unsere Gruppentreffen</td>
+<td>
+<code>project-management</code>, außer mit dem Label <code>personal</code>
+</td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/orgs/iat-dml/projects/3">Ben’s TO-DOs</a></td>
+<td>Bens persönliche Aufgaben</td>
+<td>
+<code>project-management</code>, mit dem Label <code>personal</code> und Ben zugewiesen</td>
+</tr>
+<tr class="odd">
+<td><a href="https://github.com/orgs/iat-dml/projects/8">IAT MIS</a></td>
+<td>Das IAT Management Information System</td>
+<td><code>iat-mis</code></td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/orgs/iat-dml/projects/5">service-desk</a></td>
+<td>Serviceanfragen</td>
+<td><code>service-desk</code></td>
+</tr>
+<tr class="odd">
+<td><a href="https://github.com/orgs/iat-dml/projects/10">ZALF RDM System</a></td>
+<td>Das Forschungsdatenmanagement-System des ZALF</td>
+<td><code>zalf-rdm-system</code></td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/orgs/iat-dml/projects/9">DML project template</a></td>
+<td>Nichts; wird kopiert, um neue Boards anzulegen</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>Ein eigenes Board bekommt nur eine größere Initiative mit eigenen Beteiligten. Issues aus unseren anderen Repositories fügen wir von Hand zu DML work hinzu, sobald sie einen Termin brauchen. Sub-Issues folgen ihrem übergeordneten Issue automatisch auf dessen Board.</p>
+<p>Für ein neues Board öffnen wir die Vorlage, wählen <strong>⋯ → Make a copy</strong> und richten anschließend unter <strong>⋯ → Workflows → Auto-add to project</strong> die Auto-add-Regel ein. Eine Kopie übernimmt Ansichten und Workflows, aber nicht die Auto-add-Regel. In unserem GitHub-Tarif kann jedes Board eine Regel haben, die ein Repository beobachtet.</p>
+<p>Neue Teammitglieder bekommen ein eigenes Board: eine Kopie der Vorlage mit dem Namen „Name’s TO-DOs“ und der Auto-add-Regel <code>is:issue is:open label:personal assignee:</code>, gefolgt von ihrem GitHub-Login, auf <code>project-management</code>. Die Issue-Vorlage <strong>Personal to-do</strong> in <code>project-management</code> setzt das Label <code>personal</code>.</p>
+</section><section id="sec-group_meetings" class="level5"><h5 class="anchored" data-anchor-id="sec-group_meetings">Gruppentreffen</h5>
+<p>In unseren Gruppentreffen gehen wir das Board DML work Ansicht für Ansicht durch:</p>
+<ol type="1">
+<li>
+<strong>Next 2 weeks</strong>: offene Issues mit einem Target date in den nächsten zwei Wochen (Filter der Ansicht: <code>is:open target-date:&lt;=@today+14</code>).</li>
+<li>
+<strong>Waiting on others</strong>: Issues, die darauf warten, dass jemand anderes handelt; wir klären, wer nachfasst.</li>
+<li>
+<strong>By person</strong>: woran jede und jeder von uns gerade arbeitet, gruppiert nach zugewiesener Person.</li>
+</ol>
+<p>Neue Themen aus dem Treffen bekommen ein Issue und ein Target date. Ein eigenes Board wie IAT MIS oder ZALF RDM System öffnen wir, wenn sein Thema auf der Tagesordnung steht.</p>
+</section></section><section id="training-for-our-educational-materials" class="level4"><h4 class="anchored" data-anchor-id="training-for-our-educational-materials">Training for our educational materials</h4>
 </section><section id="iat-dml.github.io-our-website" class="level4"><h4 class="anchored" data-anchor-id="iat-dml.github.io-our-website">iat-dml.github.io our website</h4>
 </section><section id="automations-and-ai-agents-skills" class="level3"><h3 class="anchored" data-anchor-id="automations-and-ai-agents-skills">Automations and AI agents + skills</h3>
 <p>TODO document dml-content-publisher and the other automations and AI agents + skills we are developing to support our work.</p>

@@ -493,10 +493,68 @@ Figure 1: Our key repositories and how they connect. Dashed arrows are automate
 </section><section id="sec-project_management" class="level4"><h4 class="anchored" data-anchor-id="sec-project_management">
 <a href="https://github.com/iat-dml/project-management"><code>project-management</code></a> for tracking projects and deliverables</h4>
 <p>The <a href="https://github.com/iat-dml/project-management">project-management repo</a> is used exclusively for internal project management by the DML group. It contains no code — it is simply a home for the issues and GitHub Projects that let us plan, track, and look back on our own work. This repo is <strong>private and will remain private</strong>; it is for internal planning only and is not intended for external visibility.</p>
-<p>The working principles are simple: everything is captured as an issue so it is searchable and traceable; every issue is assigned to one or more team members so ownership is clear; issues are added to the relevant GitHub Project so they appear on the right board and roadmap; and issues are <strong>closed, never deleted</strong>, so our history stays intact and decisions can be understood retrospectively.</p>
-<p>Alongside the standard GitHub labels, we use custom labels to classify issues: <code>admin</code> (an administrative task to be completed), <code>infrastructure</code> (our own DML infrastructure, i.e. knowledge base, templates, CI routines), <code>outreach</code> (external communication and event attendance), <code>project-idea</code> (a lead or idea for a potential DML project), and <code>training-offering</code> (a training offering to be developed).</p>
+<p>The working principles are simple: everything is captured as an issue so it is searchable and traceable; every issue is assigned to one or more team members so ownership is clear; every issue lands on a project board (see <a href="#sec-project_boards">Our project boards</a>), where it gets a <strong>Target date</strong> once we know when it should be done; and issues are <strong>closed, never deleted</strong>, so our history stays intact and decisions can be understood retrospectively.</p>
+<p>Alongside the standard GitHub labels, we use custom labels to classify issues: <code>admin</code> (an administrative task to be completed), <code>infrastructure</code> (our own DML infrastructure, i.e. knowledge base, templates, CI routines), <code>outreach</code> (external communication and event attendance), <code>project-idea</code> (a lead or idea for a potential DML project), and <code>training-offering</code> (a training offering to be developed). Three more labels steer where an issue appears and how it is dated: <code>personal</code> (a personal to-do, kept off the team board and placed on its owner’s TO-DOs board), <code>deadline</code> (the Target date is a fixed external date that cannot move, such as a submission or an application) and <code>someday</code> (kept open on purpose without a date). <code>deadline</code> and <code>someday</code> are used in our other repositories too. The <code>personal</code> label does not hide an issue: everyone in the organisation can still read it, so keep confidential details out of GitHub.</p>
 <p>When writing issues, be descriptive enough that someone can understand the issue later without extra context, link to files on <code>main</code> (with a line range where useful) when referring to specific files or lines, break larger work into <a href="https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/adding-sub-issues">sub-issues</a>, and record progress in comments as work proceeds (e.g. <em>“email sent to …”</em>) so the trail is captured on the issue itself. See the <a href="https://github.com/iat-dml/project-management/blob/main/README.md">project-management README</a> for the full overview.</p>
-</section><section id="training-for-our-educational-materials" class="level4"><h4 class="anchored" data-anchor-id="training-for-our-educational-materials">
+<section id="sec-project_boards" class="level5"><h5 class="anchored" data-anchor-id="sec-project_boards">Our project boards</h5>
+<p>We plan in <a href="https://github.com/orgs/iat-dml/projects">GitHub Projects</a>, which we call boards. Every board is made from the same template, so all of them have the same <strong>Status</strong> options (Backlog, Ready, In progress, Waiting on others, Done), a <strong>Target date</strong> and a <strong>Start date</strong>, and the same views. Each board takes in new issues from one repository by itself, through an auto-add rule.</p>
+<table class="caption-top table">
+<thead><tr class="header">
+<th>Board</th>
+<th>What it holds</th>
+<th>Takes in new issues from</th>
+</tr></thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://github.com/orgs/iat-dml/projects/1">DML work</a></td>
+<td>Team work across our repositories; the board for group meetings</td>
+<td>
+<code>project-management</code>, unless labelled <code>personal</code>
+</td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/orgs/iat-dml/projects/3">Ben’s TO-DOs</a></td>
+<td>Ben’s personal to-dos</td>
+<td>
+<code>project-management</code>, labelled <code>personal</code> and assigned to Ben</td>
+</tr>
+<tr class="odd">
+<td><a href="https://github.com/orgs/iat-dml/projects/8">IAT MIS</a></td>
+<td>The IAT Management Information System</td>
+<td><code>iat-mis</code></td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/orgs/iat-dml/projects/5">service-desk</a></td>
+<td>Service requests (see <a href="#sec-service_desk"><code>service-desk</code></a>)</td>
+<td><code>service-desk</code></td>
+</tr>
+<tr class="odd">
+<td><a href="https://github.com/orgs/iat-dml/projects/10">ZALF RDM System</a></td>
+<td>The ZALF research data management system</td>
+<td><code>zalf-rdm-system</code></td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/orgs/iat-dml/projects/9">DML project template</a></td>
+<td>Nothing; it is copied to make new boards</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>Only a larger initiative with its own stakeholders gets a board of its own. Issues from our other repositories are added to DML work by hand when they need a date, and sub-issues follow their parent onto its board automatically.</p>
+<p>To make a new board, open the template, choose <strong>⋯ → Make a copy</strong>, and then set its auto-add rule under <strong>⋯ → Workflows → Auto-add to project</strong>. A copy brings the views and workflows but not the auto-add rule, and on our GitHub plan each board can have one rule, watching one repository.</p>
+<p>When a new team member joins, they get their own board: a copy of the template named “Name’s TO-DOs”, with the auto-add rule on <code>project-management</code> set to <code>is:issue is:open label:personal assignee:</code> followed by their GitHub login. The <strong>Personal to-do</strong> issue template in <code>project-management</code> applies the <code>personal</code> label.</p>
+</section><section id="sec-group_meetings" class="level5"><h5 class="anchored" data-anchor-id="sec-group_meetings">Group meetings</h5>
+<p>In group meetings we go through the DML work board, view by view:</p>
+<ol type="1">
+<li>
+<strong>Next 2 weeks</strong>: open issues with a Target date in the coming fortnight (the view’s filter is <code>is:open target-date:&lt;=@today+14</code>).</li>
+<li>
+<strong>Waiting on others</strong>: issues blocked until someone else acts, so we can agree who follows them up.</li>
+<li>
+<strong>By person</strong>: what each of us has on, grouped by assignee.</li>
+</ol>
+<p>Anything new that comes up gets an issue and a Target date during the meeting. We open a dedicated board, such as IAT MIS or ZALF RDM System, when its topic is on the agenda.</p>
+</section></section><section id="training-for-our-educational-materials" class="level4"><h4 class="anchored" data-anchor-id="training-for-our-educational-materials">
 <code>training</code> for our educational materials</h4>
 <p><strong>In development</strong>: To be decided whether we will centralise training materials under a single repo or create seperate repos for each training offering.</p>
 </section><section id="sec-website" class="level4"><h4 class="anchored" data-anchor-id="sec-website">
