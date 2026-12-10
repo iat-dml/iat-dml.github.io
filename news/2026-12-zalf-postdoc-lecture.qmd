@@ -1,0 +1,22 @@
+---
+title: "Keeping your CV and website up to date: our ZALF Postdoc lecture"
+date: "2026-12-10"
+categories: [presentation, ZALF, open science, research software]
+image: ../assets/postdoc-lecture-pipeline.png
+image-alt: "Diagram from the talk: you log a talk, paper or grant once in profi, a public GitHub repository with one YAML file per CV section, and the website and the CV, each built from a Quarto template, update automatically."
+description: "In the ZALF Postdoc lecture on 10 December, Ben showed how a CV and a personal website can update themselves from one list of activities kept on GitHub."
+---
+
+On 10 December Ben Black gave the ZALF Postdoc lecture, "An efficient approach to keeping your research profile up to date". Most researchers keep a CV and many keep a personal website. Unlike Google Scholar or ORCID, these do not update themselves: each new paper or talk has to be added by hand, in every place.
+
+A current website is worth the effort. When Ben applied to lead the DML group, he could show dashboards from earlier projects on his website instead of describing them. The talk was about removing the hand editing that keeps such a site current.
+
+The approach is to enter each activity once. Ben keeps a public GitHub repository called profi, with one YAML file (a simple, structured text format) for each section of his CV. When he adds an entry, an automatic check catches typing errors. The website and the CV, both built with [Quarto](https://quarto.org/), then rebuild themselves and pull in the new entry.
+
+![One entry in publications.yaml appears on the website and in the CV without further editing.](../assets/postdoc-lecture-one-entry.png){fig-alt="A trimmed publications.yaml entry for a 2026 paper in the Journal of Environmental Management, with an arrow to the same paper on Ben Black's website, with buttons for DOI, preprint, code and a plain-language summary, and in his CV, with the full author list." fig-align="center"}
+
+At the end of the talk Ben added a new book chapter to profi live. It appeared in the online CV about two minutes after it was pushed to GitHub, and on the website about two minutes later. He also showed where AI agents help, with design and the routine around each new post, while arguing that the writing itself should stay with the author.
+
+The advice for getting started was to begin with a publication list: one YAML file, often converted from an existing BibTeX export, and one page that reads it. [profi](https://github.com/blenback/profi), the [website](https://github.com/blenback/blenback.github.io) and the [CV](https://github.com/blenback/curriculum-vitae) are public on GitHub. Our [Quarto workshop](2026-11-zalf-quarto-workshop.qmd) covers the tool behind them, and its material is [online](https://iat-dml.github.io/quarto-workshop/).
+
+We would like to thank [TO CONFIRM: organisers of the ZALF Postdoc lecture] for the invitation, and everyone who attended. If you would like help setting up something similar for your own work or a project website, [get in touch](../contact-form.qmd).
