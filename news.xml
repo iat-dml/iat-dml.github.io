@@ -10,7 +10,43 @@
 <atom:link href="https://iat-dml.github.io/news.xml" rel="self" type="application/rss+xml"/>
 <description>This is the website of the Data and Modelling Infrastructure for Living Labs Working group (SWG) of the Innovation Center for Agricultural System Transformation (IAT) as part of the Leibniz Centre for Agricultural Landscape Research (ZALF).</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Thu, 19 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Keeping your CV and website up to date: our ZALF Postdoc lecture</title>
+  <link>https://iat-dml.github.io/news/2026-12-zalf-postdoc-lecture.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<script>window.__articleHeroImage = "../assets/postdoc-lecture-pipeline.png";</script>
+<p>On 10 December I (Ben) gave a talk as part of the ZALF Postdoc lecture series: “An efficient approach to keeping your research profile up to date”. As researchers, there is an increasing pressure to promote and track our activities through various services: ORCID, ResearchGate, Google Scholar, Clarivate etc. However, these are optional and the most important channels are still our CV and a personal website. In this talk I demonstrated my workflow I have developed using custom templates and free automations (via GitHub) that allows me to keep my profile up to date with a minimum of editing by hand.</p>
+<p>My approach is to enter each activity once in a GitHub repository called profi, with one YAML file (a simple, structured text format) for each section of my CV. When I add an entry, an automatic check catches typing errors. The website and the CV, both built with <a href="https://quarto.org/">Quarto</a>, then rebuild themselves and pull in the new entry. In the end of the talk I also showed where AI agents can help in both setting up and making this workflow more efficient.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../assets/postdoc-lecture-one-entry.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="One entry in publications.yaml appears on the website and in the CV without further editing."><img src="https://iat-dml.github.io/assets/postdoc-lecture-one-entry.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="A trimmed publications.yaml entry for a 2026 paper in the Journal of Environmental Management, with an arrow to the same paper on my website, with buttons for DOI, preprint, code and a plain-language summary, and in my CV, with the full author list."></a></p>
+</figure>
+</div>
+<figcaption>One entry in publications.yaml appears on the website and in the CV without further editing.</figcaption>
+</figure>
+</div>
+<p>If you want to get started with a similar approach for yourself, my acitvities repo <a href="https://github.com/blenback/profi">profi</a>, <a href="https://github.com/blenback/blenback.github.io">website</a> and <a href="https://github.com/blenback/curriculum-vitae">CV</a> are public on GitHub. Our DML <a href="../news/2026-11-zalf-quarto-workshop.html">Quarto workshop</a> covers the tool behind them, and its material is <a href="https://iat-dml.github.io/quarto-workshop/">online</a>.</p>
+<p>We would like to thank Camille Imbert and Marlene Palka for the invitation, and everyone who attended. If you would like help setting up something similar for your own work or a project website, <a href="../contact-form.html">get in touch</a>.</p>
+
+
+
+ ]]></description>
+  <category>presentation</category>
+  <category>ZALF</category>
+  <category>open science</category>
+  <category>research software</category>
+  <guid>https://iat-dml.github.io/news/2026-12-zalf-postdoc-lecture.html</guid>
+  <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://iat-dml.github.io/assets/postdoc-lecture-pipeline.png" medium="image" type="image/png" height="52" width="144"/>
+</item>
 <item>
   <title>Quarto workshop at the ZALF Science Conference 2026</title>
   <link>https://iat-dml.github.io/news/2026-11-zalf-quarto-workshop.html</link>
