@@ -44,6 +44,8 @@ Some documents that provide guiding principles:
 
 - [Dataviz Inspiration: A collection curated by Yan Holtz of some of the best data visualizations available](https://www.dataviz-inspiration.com/)
 
+- [Data Visualisation Guide (data.europa.eu)](https://data.europa.eu/apps/data-visualisation-guide/) - A guide from the EU's open data portal, covering design principles, data storytelling, common pitfalls, chart types, accessibility and the Grammar of Graphics. Can be followed as a course or browsed by topic.
+
 ## R
 
 - [What they forgot to teach you about R](https://rstats.wtf/)

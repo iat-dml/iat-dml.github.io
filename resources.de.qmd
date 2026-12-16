@@ -42,6 +42,8 @@ Einige Dokumente, die Leitlinien enthalten:
 
 - [Dataviz-Inspiration: Eine von Yan Holtz kuratierte Sammlung einiger der besten verfügbaren Datenvisualisierungen](https://www.dataviz-inspiration.com/)
 
+- [Data Visualisation Guide (data.europa.eu)](https://data.europa.eu/apps/data-visualisation-guide/) – Ein Leitfaden des Open-Data-Portals der EU zu Gestaltungsprinzipien, Data Storytelling, häufigen Fehlern, Diagrammtypen, Barrierefreiheit und der Grammar of Graphics. Kann als Kurs durchgearbeitet oder nach Themen durchsucht werden.
+
 ## R
 
 - [Was man dir über R nicht beigebracht hat](https://rstats.wtf/)
