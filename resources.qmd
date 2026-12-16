@@ -70,7 +70,7 @@ Some documents that provide guiding principles:
 
 - [ORKG Ask: Open Source scholarly search and exploration system powered by Vector Search, Large Language Models and Knowledge Graphs](https://ask.orkg.org/)
 
-- [Rspace: Interoperable research tools across domains, facilitating machine actionable passage of data and metadata through all stages of the research lifecycleinteroperable research tools across domains, facilitating machine actionable passage of data and metadata through all stages of the research lifecycle](https://www.researchspace.com/about)
+- [Rspace: Interoperable research tools across domains, facilitating machine actionable passage of data and metadata through all stages of the research lifecycle](https://www.researchspace.com/about)
 
 - [EU alternatives for software](https://european-alternatives.eu/categories) - A directory of software alternatives to popular proprietary software, with a focus on European users and organizations.
 
