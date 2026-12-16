@@ -480,7 +480,7 @@
     "href": "resources.html#data-visualisation",
     "title": "Resources and tools",
     "section": "Data visualisation",
-    "text": "Data visualisation\n\nFundamentals of Data Visualization\nOpen Visualisation Academy\nDataviz Inspiration: A collection curated by Yan Holtz of some of the best data visualizations available"
+    "text": "Data visualisation\n\nFundamentals of Data Visualization\nOpen Visualisation Academy\nDataviz Inspiration: A collection curated by Yan Holtz of some of the best data visualizations available\nData Visualisation Guide (data.europa.eu) - A guide from the EU’s open data portal, covering design principles, data storytelling, common pitfalls, chart types, accessibility and the Grammar of Graphics. Can be followed as a course or browsed by topic."
   },
   {
     "objectID": "resources.html#r",
@@ -508,14 +508,14 @@
     "href": "resources.html#tools-and-software",
     "title": "Resources and tools",
     "section": "Tools and Software",
-    "text": "Tools and Software\n\nAcademic Cloud\nTIB AIsstant\nORKG Ask: Open Source scholarly search and exploration system powered by Vector Search, Large Language Models and Knowledge Graphs\nRspace: Interoperable research tools across domains, facilitating machine actionable passage of data and metadata through all stages of the research lifecycleinteroperable research tools across domains, facilitating machine actionable passage of data and metadata through all stages of the research lifecycle\nEU alternatives for software - A directory of software alternatives to popular proprietary software, with a focus on European users and organizations.\nInkscape - Open source vector graphics editor, alternative to Adobe products, useful for creating and editing figures for publications and presentations. Available via the ZALF baramundi client.\nSoRA Geolinking service for social science data"
+    "text": "Tools and Software\n\nAcademic Cloud\nTIB AIssistant\nORKG Ask: Open Source scholarly search and exploration system powered by Vector Search, Large Language Models and Knowledge Graphs\nRspace: Interoperable research tools across domains, facilitating machine actionable passage of data and metadata through all stages of the research lifecycle\nEU alternatives for software - A directory of software alternatives to popular proprietary software, with a focus on European users and organizations.\nInkscape - Open source vector graphics editor, alternative to Adobe products, useful for creating and editing figures for publications and presentations. Available via the ZALF baramundi client.\nSoRA Geolinking service for social science data"
   },
   {
     "objectID": "resources.html#training",
     "href": "resources.html#training",
     "title": "Resources and tools",
     "section": "Training",
-    "text": "Training\n\nDigital Research Academy - a trainer network focused on Open Science, Data Literacy, and Research Software Engineering (DRA’s [Zenodo collection] (https://zenodo.org/communities/digiresacademy/records?q=&l=list&p=1&s=10&sort=newest)).\nBERD academy\nBERD reproducible research course\nNFDI4Earth - Educational Portal\nAssured Training -Ensures the safe, legal, and ethical use of sensitive data through targeted training and certification.\nLiebniz Institute for the Social Sciences (GESIS)"
+    "text": "Training\n\nDigital Research Academy - a trainer network focused on Open Science, Data Literacy, and Research Software Engineering (DRA’s Zenodo collection).\nBERD academy\nBERD reproducible research course\nNFDI4Earth - Educational Portal\nAssured Training -Ensures the safe, legal, and ethical use of sensitive data through targeted training and certification.\nLeibniz Institute for the Social Sciences (GESIS)"
   },
   {
     "objectID": "team-manual.html",

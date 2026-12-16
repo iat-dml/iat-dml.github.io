@@ -438,7 +438,7 @@
     "href": "resources.html#datenvisualisierung",
     "title": "„Ressourcen und Tools“",
     "section": "Datenvisualisierung",
-    "text": "Datenvisualisierung\n\nGrundlagen der Datenvisualisierung\nOpen Visualisation Academy\nDataviz-Inspiration: Eine von Yan Holtz kuratierte Sammlung einiger der besten verfügbaren Datenvisualisierungen"
+    "text": "Datenvisualisierung\n\nGrundlagen der Datenvisualisierung\nOpen Visualisation Academy\nDataviz-Inspiration: Eine von Yan Holtz kuratierte Sammlung einiger der besten verfügbaren Datenvisualisierungen\nData Visualisation Guide (data.europa.eu) – Ein Leitfaden des Open-Data-Portals der EU zu Gestaltungsprinzipien, Data Storytelling, häufigen Fehlern, Diagrammtypen, Barrierefreiheit und der Grammar of Graphics. Kann als Kurs durchgearbeitet oder nach Themen durchsucht werden."
   },
   {
     "objectID": "resources.html#r",
@@ -466,14 +466,14 @@
     "href": "resources.html#tools-und-software",
     "title": "„Ressourcen und Tools“",
     "section": "Tools und Software",
-    "text": "Tools und Software\n\nAcademic Cloud\nTIB Assistant\nORKG Ask: Open-Source-System zur wissenschaftlichen Suche und Erkundung, basierend auf Vektorsuche, großen Sprachmodellen und Wissensgraphen\nRspace: Domänenübergreifende, interoperable Forschungswerkzeuge, die den maschinell verarbeitbaren Austausch von Daten und Metadaten in allen Phasen des Forschungslebenszyklus ermöglichen\nEU-Alternativen für Software – Ein Verzeichnis von Software-Alternativen zu gängiger proprietärer Software, mit Schwerpunkt auf europäischen Nutzern und Organisationen.\nInkscape – Open-Source-Vektorgrafik-Editor, Alternative zu Adobe-Produkten, nützlich zum Erstellen und Bearbeiten von Abbildungen für Publikationen und Präsentationen. Verfügbar über den ZALF-baramundi-Client.\nSoRA-Geolinking-Dienst für sozialwissenschaftliche Daten"
+    "text": "Tools und Software\n\nAcademic Cloud\nTIB AIssistant\nORKG Ask: Open-Source-System zur wissenschaftlichen Suche und Erkundung, basierend auf Vektorsuche, großen Sprachmodellen und Wissensgraphen\nRspace: Domänenübergreifende, interoperable Forschungswerkzeuge, die den maschinell verarbeitbaren Austausch von Daten und Metadaten in allen Phasen des Forschungslebenszyklus ermöglichen\nEU-Alternativen für Software – Ein Verzeichnis von Software-Alternativen zu gängiger proprietärer Software, mit Schwerpunkt auf europäischen Nutzern und Organisationen.\nInkscape – Open-Source-Vektorgrafik-Editor, Alternative zu Adobe-Produkten, nützlich zum Erstellen und Bearbeiten von Abbildungen für Publikationen und Präsentationen. Verfügbar über den ZALF-baramundi-Client.\nSoRA-Geolinking-Dienst für sozialwissenschaftliche Daten"
   },
   {
     "objectID": "resources.html#schulungen",
     "href": "resources.html#schulungen",
     "title": "„Ressourcen und Tools“",
     "section": "Schulungen",
-    "text": "Schulungen\n\nDigital Research Academy – ein Netzwerk von Schulungsanbietern mit den Schwerpunkten Open Science, Datenkompetenz und Research Software Engineering (DRA-[Zenodo-Sammlung] (https://zenodo.org/communities/digiresacademy/records?q=&l=list&p=1&s=10&sort=newest)).\nBERD-Akademie\nBERD-Kurs zu reproduzierbarer Forschung\nNFDI4Earth – Bildungsportal\nAssured Training – Gewährleistet die sichere, rechtmäßige und ethische Nutzung sensibler Daten durch gezielte Schulungen und Zertifizierungen.\nLiebniz-Institut für Sozialwissenschaften (GESIS)"
+    "text": "Schulungen\n\nDigital Research Academy – ein Netzwerk von Schulungsanbietern mit den Schwerpunkten Open Science, Datenkompetenz und Research Software Engineering (DRA-Zenodo-Sammlung).\nBERD-Akademie\nBERD-Kurs zu reproduzierbarer Forschung\nNFDI4Earth – Bildungsportal\nAssured Training – Gewährleistet die sichere, rechtmäßige und ethische Nutzung sensibler Daten durch gezielte Schulungen und Zertifizierungen.\nLeibniz-Institut für Sozialwissenschaften (GESIS)"
   },
   {
     "objectID": "team-manual.html",
