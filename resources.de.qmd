@@ -18,7 +18,7 @@ Einige Dokumente, die Leitlinien enthalten:
 
 - [Forschungsethik der DFG](https://www.dfg.de/de/grundlagen-themen/grundlagen-und-prinzipien-der-foerderung/gwp)
 
-- [Liebniz-Zentrum für gute wissenschaftliche Praxis](https://www.leibniz-gemeinschaft.de/ueber-uns/leibniz-integritaet/gute-wissenschaftliche-praxis-und-ombudswesen)
+- [Leibniz-Zentrum für gute wissenschaftliche Praxis](https://www.leibniz-gemeinschaft.de/ueber-uns/leibniz-integritaet/gute-wissenschaftliche-praxis-und-ombudswesen)
 
 ## Open-Science-Communities und -Initiativen
 
@@ -64,9 +64,9 @@ Einige Dokumente, die Leitlinien enthalten:
 
 - [Academic Cloud](https://academiccloud.de/)
 
-- [TIB Assistant]()
+- [TIB AIssistant](https://aissistant.tib.eu/)
 
-- [ORKG Ask: Open-Source-System zur wissenschaftlichen Suche und Erkundung, basierend auf Vektorsuche, großen Sprachmodellen und Wissensgraphen](https://ask.orkg.org/https://ask.orkg.org/)
+- [ORKG Ask: Open-Source-System zur wissenschaftlichen Suche und Erkundung, basierend auf Vektorsuche, großen Sprachmodellen und Wissensgraphen](https://ask.orkg.org/)
 
 - [Rspace: Domänenübergreifende, interoperable Forschungswerkzeuge, die den maschinell verarbeitbaren Austausch von Daten und Metadaten in allen Phasen des Forschungslebenszyklus ermöglichen](https://www.researchspace.com/about)
 
@@ -78,7 +78,7 @@ Einige Dokumente, die Leitlinien enthalten:
 
 ## Schulungen
 
-- [Digital Research Academy](https://digital-research.academy/) – ein Netzwerk von Schulungsanbietern mit den Schwerpunkten Open Science, Datenkompetenz und Research Software Engineering (DRA-\[Zenodo-Sammlung\] (https://zenodo.org/communities/digiresacademy/records?q=&l=list&p=1&s=10&sort=newest)).
+- [Digital Research Academy](https://digital-research.academy/) – ein Netzwerk von Schulungsanbietern mit den Schwerpunkten Open Science, Datenkompetenz und Research Software Engineering (DRA-[Zenodo-Sammlung](https://zenodo.org/communities/digiresacademy/records?q=&l=list&p=1&s=10&sort=newest)).
 
 - [BERD-Akademie](https://www.berd-nfdi.de/berd-academy/)
 
@@ -88,4 +88,4 @@ Einige Dokumente, die Leitlinien enthalten:
 
 - [Assured Training](https://assured-training.org/) – Gewährleistet die sichere, rechtmäßige und ethische Nutzung sensibler Daten durch gezielte Schulungen und Zertifizierungen.
 
-- [Liebniz-Institut für Sozialwissenschaften (GESIS)](https://www.gesis.org/en/gesis-training)
+- [Leibniz-Institut für Sozialwissenschaften (GESIS)](https://www.gesis.org/en/gesis-training)
